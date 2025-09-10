@@ -1,0 +1,10 @@
+spring:
+  application:
+    name:
+  data:
+    mongodb:
+      host:
+      port:
+      database:
+      username:
+      password:
